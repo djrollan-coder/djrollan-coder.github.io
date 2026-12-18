@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ghbdsn → привіт: конвертер розкладки та виправлення на Mac</title>
+<meta name="description" content="Вставте текст, набраний не в тій розкладці, й одразу отримайте правильний. А ще — як виправляти розкладку на Mac без повторного набору.">
+<link rel="canonical" href="https://djrollan-coder.github.io/uk/articles/fix-wrong-keyboard-layout-mac.html">
+<link rel="alternate" hreflang="en" href="https://djrollan-coder.github.io/articles/fix-wrong-keyboard-layout-mac.html">
+<link rel="alternate" hreflang="uk" href="https://djrollan-coder.github.io/uk/articles/fix-wrong-keyboard-layout-mac.html">
+<link rel="alternate" hreflang="x-default" href="https://djrollan-coder.github.io/articles/fix-wrong-keyboard-layout-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Roman Motornyi — Apps">
+<meta property="og:title" content="ghbdsn → привіт: конвертер розкладки та виправлення на Mac">
+<meta property="og:description" content="Вставте текст, набраний не в тій розкладці, й одразу отримайте правильний. А ще — як виправляти розкладку на Mac без повторного набору.">
+<meta property="og:url" content="https://djrollan-coder.github.io/uk/articles/fix-wrong-keyboard-layout-mac.html">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://djrollan-coder.github.io/lingrab/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Набрали «ghbdsn» замість «привіт»? Конвертер розкладки", "description": "Вставте текст, набраний не в тій розкладці, й одразу отримайте правильний. А ще — як виправляти розкладку на Mac без повторного набору.", "inLanguage": "uk", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Roman Motornyi", "url": "https://djrollan-coder.github.io/about/"}, "publisher": {"@type": "Person", "name": "Roman Motornyi", "url": "https://djrollan-coder.github.io/about/"}, "image": "https://djrollan-coder.github.io/lingrab/assets/icon.png", "mainEntityOfPage": "https://djrollan-coder.github.io/uk/articles/fix-wrong-keyboard-layout-mac.html"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Застосунки", "item": "https://djrollan-coder.github.io/uk/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://djrollan-coder.github.io/uk/articles/"}, {"@type": "ListItem", "position": 3, "name": "Набрали «ghbdsn» замість «привіт»? Конвертер розкладки", "item": "https://djrollan-coder.github.io/uk/articles/fix-wrong-keyboard-layout-mac.html"}]}]</script>
+</head>
+<body style="--glow:#5b6cff; --glow2:#8a4fff">
+<header>
+  <div class="wrap">
+    <a class="brand" href="/uk/">Roman Motornyi <span class="badge">Apps</span></a>
+    <nav>
+      <a class="hide-sm" href="/uk/">Застосунки</a>
+      <a href="/uk/articles/">Статті</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="article">
+  <nav class="crumbs"><a href="/uk/">Застосунки</a> / <a href="/uk/articles/">Статті</a></nav>
+  <h1>Набрали «ghbdsn» замість «привіт»? Конвертер розкладки</h1>
+  <div class="meta"><span><a href="/about/">Roman Motornyi</a></span><time datetime="2026-12-18">18 грудня 2026</time><span><a href="/uk/articles/fix-wrong-keyboard-layout-mac.html" hreflang="en" lang="en">English</a></span></div>
+<p class="intro">Вставте сюди текст, набраний не в тій розкладці, — конвертер одразу покаже, що ви мали на увазі. Він працює в обидва боки й нічого не надсилає в інтернет.</p>
+<div class="converter" id="converter">
+  <label for="conv-in">Текст у неправильній розкладці</label>
+  <textarea id="conv-in" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off">ghbdsn</textarea>
+  <div class="row"><label for="conv-layout">Розкладка</label><select id="conv-layout"><option value="uk">QWERTY ↔ українська</option><option value="ru">QWERTY ↔ російська</option></select></div>
+  <label for="conv-out">Результат</label>
+  <output id="conv-out" for="conv-in">привіт</output>
+  <button class="btn" type="button" data-done="Скопійовано">Скопіювати</button>
+</div>
+<h2>Чому так виходить</h2>
+<p>Українська та англійська розкладки ділять ті самі фізичні клавіші. Якщо ввімкнено не ту мову, кожна клавіша все одно дає літеру — просто з іншого алфавіту. Тому «привіт» перетворюється на «ghbdsn», а «hello», набране українською, — на «руддщ».</p>
+<p>Кожній клавіші відповідає одна літера, тож текст можна точно відновити. Розділові знаки теж підкоряються цьому правилу: на <kbd>[</kbd> стоїть х, на <kbd>]</kbd> — ї, на <kbd>;</kbd> — ж, на <kbd>'</kbd> — є, на <kbd>,</kbd> — б, на <kbd>.</kbd> — ю.</p>
+<h2>Як виправити розкладку просто в програмі на Mac</h2>
+<p><a href="/uk/lingrab/">Lingrab</a> додає в меню «Служби» macOS команду, яка перетворює виділений текст там, де ви його набрали. Вона розрахована на класичну пару QWERTY ↔ ЙЦУКЕН; для українських літер і, ї та є скористайтеся конвертером вище.</p>
+<ol>
+<li>Виділіть текст у неправильній розкладці.</li>
+<li>Клацніть його правою кнопкою або відкрийте меню програми й виберіть <strong>Служби</strong>.</li>
+<li>Виберіть команду Lingrab — слово зміниться на місці.</li>
+</ol>
+<div class="note"><p><strong>Зробіть це одним натисканням.</strong> У системних параметрах macOS відкрийте «Клавіатура» → «Сполучення клавіш» → «Служби», знайдіть команду Lingrab і призначте їй сполучення клавіш.</p></div>
+<h2>Як помилятися рідше</h2>
+<ul>
+<li><strong>Перемикайте мову швидко.</strong> Зазвичай це робить <kbd>⌃Пробіл</kbd>, а на клавіатурах із клавішею «Глобус» — вона сама.</li>
+<li><strong>Тримайте меню введення на видноті.</strong> Увімкніть показ меню введення в рядку меню, щоб завжди бачити поточну розкладку.</li>
+<li><strong>Дозвольте macOS памʼятати мову документа.</strong> Увімкніть автоматичне перемикання на джерело введення документа: український чат залишиться українським, а англійський лист — англійським.</li>
+</ul>
+<h2>Запитання</h2>
+<h3>Чи зберігає конвертер мій текст?</h3>
+<p>Ні. Перетворення відбувається у вашому браузері, текст нікуди не передається.</p>
+<h3>Чи працює він у зворотний бік?</h3>
+<p>Так. Якщо в тексті більше кирилиці, конвертер сам перетворить його на латиницю: «руддщ» стане «hello».</p>
+  <div class="app-cta">
+    <img class="icon" src="/lingrab/assets/icon.webp" alt="">
+    <div>
+      <h3><a href="/uk/lingrab/">Lingrab</a></h3>
+      <p>Копіюйте текст з будь-якої частини екрана Mac. Безкоштовно в Mac App Store.</p>
+      <a class="store-badge" href="https://apps.apple.com/app/id6826781072" target="_blank" rel="noopener"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-mac-app-store/black/en-us" alt="Download on the Mac App Store"></a>
+    </div>
+  </div>
+  <section class="related">
+    <h2>Інші статті</h2>
+    <div class="posts">
+<a class="post" href="/uk/articles/copy-text-from-image-mac.html" style="--glow:#5b6cff"><span class="tag">Lingrab · Mac</span><h3>Як скопіювати текст із зображення, відео чи PDF на Mac</h3><p>Три способи скопіювати текст, який не виділяється на Mac: Live Text, знімок екрана або одне сполучення клавіш у будь-якій програмі.</p></a>
+<a class="post" href="/uk/articles/exact-battery-percentage-iphone.html" style="--glow:#34c759"><span class="tag">BigBattery · iPhone</span><h3>Як увімкнути відсотки заряду на iPhone</h3><p>Де ввімкнути відсотки заряду на iPhone, чому застосунки бачать їх із кроком 5% і як зробити індикатор великим на весь екран.</p></a>
+<a class="post" href="/uk/articles/mac-clipboard-history.html" style="--glow:#5b6cff"><span class="tag">Lingrab · Mac</span><h3>Як відкрити буфер обміну та його історію на Mac</h3><p>Де на Mac подивитися буфер обміну, як увімкнути його історію в Spotlight на macOS Tahoe і що робити на старіших версіях macOS.</p></a>
+    </div>
+  </section>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Roman Motornyi</span>
+    <nav><a href="/about/">Про мене</a><a href="https://t.me/iroll" target="_blank" rel="noopener">Telegram</a><a href="mailto:djrollan1@gmail.com">djrollan1@gmail.com</a></nav>
+  </div>
+</footer>
+<script src="/layout-converter.js"></script>
+</body>
+</html>

@@ -275,3 +275,15 @@ body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-event
   header nav { gap: 12px; }
   .brand { font-size: 17px; }
 }
+
+/* Конвертер раскладки в статье */
+.converter { display: grid; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 26px 0; }
+.converter label { font-size: 14px; font-weight: 600; color: var(--muted); }
+.converter textarea, .converter select { width: 100%; box-sizing: border-box; font: inherit; font-size: 18px; color: var(--text);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; }
+.converter .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.converter .row select { width: auto; font-size: 15px; }
+.converter output { display: block; min-height: 30px; font-size: 22px; font-weight: 600; white-space: pre-wrap; overflow-wrap: anywhere; }
+.converter .btn { justify-self: start; font: inherit; font-weight: 600; cursor: pointer; color: var(--text); background: transparent; }
+.article table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+.article th, .article td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }

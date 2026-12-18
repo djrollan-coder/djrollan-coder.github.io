@@ -1,0 +1,52 @@
+{
+  "ui": {
+    "uk": {
+      "apps": "Застосунки", "articles": "Статті", "about": "Про мене", "faq": "Запитання", "back": "← Усі застосунки", "more": "Інші статті",
+      "cta": {
+        "lingrab": "Копіюйте текст з будь-якої частини екрана Mac. Безкоштовно в Mac App Store.",
+        "bigbattery": "Величезний, добре помітний індикатор заряду для iPhone. Безкоштовно в App Store."
+      }
+    },
+    "es": {
+      "apps": "Apps", "articles": "Guías", "about": "Sobre mí", "faq": "Preguntas frecuentes", "back": "← Todas las apps", "more": "Más guías",
+      "cta": {
+        "lingrab": "Copia texto de cualquier parte de la pantalla del Mac. Gratis en la Mac App Store.",
+        "bigbattery": "La carga del iPhone en grande y fácil de leer. Gratis en la App Store."
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "uk": ["Застосунки для Mac та iPhone — Роман Моторний", "Маленькі нативні застосунки для Mac та iPhone: Lingrab копіює текст з екрана, BigBattery показує заряд великим. Без акаунтів, реклами й стеження."],
+      "es": ["Apps para Mac y iPhone de Roman Motornyi", "Pequeñas apps nativas para Mac y iPhone: Lingrab copia texto de la pantalla y BigBattery muestra la carga en grande. Sin cuentas, anuncios ni rastreo."]
+    },
+    "lingrab": {
+      "uk": ["Lingrab: копіювання тексту з екрана Mac — безкоштовно", "Натисніть ⌥⌘1 і виділіть область: текст із зображення, відео чи PDF одразу в буфері. Ще читання вголос, виправлення розкладки та історія буфера."],
+      "es": ["Lingrab: copiar texto de la pantalla del Mac (OCR) gratis", "Pulsa ⌥⌘1 y arrastra para copiar texto de imágenes, vídeos y PDF en el Mac. Con lectura en voz alta e historial del portapapeles. Gratis."]
+    },
+    "bigbattery": {
+      "uk": ["BigBattery — великий індикатор заряду для iPhone", "Великий відсоток заряду iPhone на весь екран, у віджетах екрана блокування й «Дім» та в StandBy. Безкоштовно в App Store."],
+      "es": ["BigBattery: porcentaje de batería en grande para iPhone", "La carga del iPhone en grande: a pantalla completa, en widgets de la pantalla bloqueada y de inicio, y en StandBy. Gratis en la App Store."]
+    },
+    "allcommander": {
+      "uk": ["All Commander — двопанельний файловий менеджер для Mac", "Швидкий файловий менеджер для Mac у дусі Total Commander: дві панелі, F-клавіші, вкладки, пакетне перейменування, пошук дублікатів, zip-архіви."],
+      "es": ["All Commander: gestor de archivos de doble panel para Mac", "Gestor de archivos rápido para Mac al estilo de Total Commander: dos paneles, teclas F, pestañas, renombrado por lotes, duplicados y archivos zip."]
+    },
+    "allradio": {
+      "uk": ["All Radio — радіо всього світу для iPhone, iPad і Mac", "Тисячі радіостанцій з усього світу на iPhone, iPad і Mac: пошук за жанром, країною та настроєм."],
+      "es": ["All Radio: emisoras de todo el mundo en iPhone, iPad y Mac", "Miles de emisoras de radio de todo el mundo en iPhone, iPad y Mac: busca por género, país o estado de ánimo."]
+    },
+    "djiroll": {
+      "uk": ["Dj @iRoll — DJ-застосунок для Mac з вашим контролером", "DJ-застосунок для Mac, що працює з більшістю контролерів: Pioneer DJ, Denon DJ, Hercules, Numark, Reloop. Будь-який інший MIDI-пристрій можна налаштувати."],
+      "es": ["Dj @iRoll: app de DJ para Mac compatible con tu controlador", "App de DJ para Mac que funciona con la mayoría de controladores: Pioneer DJ, Denon DJ, Hercules, Numark y Reloop. Puedes mapear cualquier otro MIDI."]
+    },
+    "djpro4": {
+      "uk": ["DJ Pro 4 iRoll — DJ для Mac з Denon LC6000 та X1850", "DJ-застосунок для Mac, що працює з технікою Denon DJ: контролерами LC6000 Prime, мікшером X1850 Prime, медіатеками Engine DJ і не тільки."],
+      "es": ["DJ Pro 4 iRoll: app de DJ para Mac con Denon LC6000 y X1850", "App de DJ para Mac que funciona con equipos Denon DJ: controladores LC6000 Prime, mezclador X1850 Prime, bibliotecas de Engine DJ y más."]
+    },
+    "articles": {
+      "uk": ["Статті про Mac та iPhone — Роман Моторний", "Короткі практичні статті про Mac та iPhone: копіювання тексту з екрана, історія буфера обміну, розкладка клавіатури й заряд батареї."],
+      "es": ["Guías para Mac y iPhone — Roman Motornyi", "Guías breves y prácticas para Mac y iPhone: copiar texto de la pantalla, historial del portapapeles y porcentaje de batería."]
+    }
+  }
+}
